@@ -1,0 +1,34 @@
+[Unit]
+Description=Enigma onion messenger server
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=simple
+LogNamespace=enigma
+User=enigma-server
+Group=enigma-server
+WorkingDirectory=/opt/enigma-server
+EnvironmentFile=/etc/enigma/server.env
+ExecStart=/opt/enigma-server/.venv/bin/python -u /opt/enigma-server/run_server_headless.py --data-dir /var/lib/enigma-server --bridges-file /etc/enigma/bridges.txt --status-file /run/enigma-server/ready.json
+StateDirectory=enigma-server
+StateDirectoryMode=0700
+RuntimeDirectory=enigma-server
+RuntimeDirectoryMode=0755
+Restart=on-failure
+RestartSec=30
+TimeoutStopSec=30
+UMask=0077
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+PrivateDevices=true
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ProtectControlGroups=true
+CapabilityBoundingSet=
+TasksMax=96
+
+[Install]
+WantedBy=multi-user.target

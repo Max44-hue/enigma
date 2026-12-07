@@ -1,0 +1,27 @@
+Enigma Mobile 0.7.1
+Copyright (c) 2026 Max44-hue
+This application is provided without warranty under GNU AGPL version 3.
+Corresponding source and build scripts:
+https://github.com/Max44-hue/enigma/tree/v1.3.2/android
+
+Third-party components retain their own licenses:
+
+Tor Android 0.4.8.16 and its native dependencies
+https://github.com/guardianproject/tor-android/tree/0.4.8.16
+
+jtorctl 0.4.5.7
+https://github.com/guardianproject/jtorctl/tree/0.4.5.7
+
+IPtProxy 5.7.0 (including Lyrebird and Go dependencies)
+https://github.com/tladesignz/IPtProxy/tree/5.7.0
+
+LazySodium Android 5.2.0 and libsodium
+https://github.com/terl/lazysodium-android
+https://repo.maven.apache.org/maven2/com/goterl/lazysodium-android/5.2.0/
+https://github.com/jedisct1/libsodium
+
+JNA 5.17.0
+https://github.com/java-native-access/jna/tree/5.17.0
+
+Kotlin libraries 2.0.21
+https://github.com/JetBrains/kotlin/tree/v2.0.21
